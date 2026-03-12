@@ -1,0 +1,32 @@
+---
+import '../styles/global.css';
+const { title = 'Te Maru o Mauao — Tauranga Moana Basketball' } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Tauranga Māori Basketball Association — whānau who love, live and breathe basketball in Tauranga Moana." />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <nav>
+      <a href="/" class="logo">
+        <img src="/images/tgamoa2.jpg" alt="Te Maru o Mauao" />
+        <span>Te Maru o Mauao</span>
+      </a>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#history">History</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#connect">Connect</a>
+      </div>
+    </nav>
+    <slot />
+    <footer>
+      <p>© {new Date().getFullYear()} Te Maru o Mauao — Tauranga Moana Basketball Association</p>
+    </footer>
+  </body>
+</html>
